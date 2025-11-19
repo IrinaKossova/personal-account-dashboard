@@ -1,0 +1,228 @@
+/* Top */
+.notifications-section {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+    background-color: black;
+}
+
+.notifications-section__back-button {
+    width: 6px;
+    height: 12px;
+    font-weight: bold;
+}
+
+.notifications-section__icon-button {
+    width: 18px;
+    height: 17px;
+    fill: white;
+} 
+
+.notifications-section__icon-button:hover,
+.notifications-section__icon-button:active,
+.notifications-section__icon-button:focus {
+    fill: var(--orange-color);
+}
+
+.notifications-section__back-button:hover,
+.notifications-section__back-button:active,
+.notifications-section__back-button:focus {
+color: var(--orange-color);
+}
+
+/* Nav */
+
+.notifications-nav {
+    background-color: black;
+}
+
+.notifications-nav__list {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 12px 16px 12px 16px;
+}
+
+.notifications-nav__link {
+    padding-bottom: 12px;
+    color: var(--light-grey-color);
+}
+
+.notifications-nav__text {
+    font-weight: 400;
+    line-height: 114%;
+    text-align: center;
+}
+
+.notifications-nav__link:hover,
+.notifications-nav__link:focus,
+.notifications-nav__link:active {
+    color: var(--orange-color);
+    border-bottom: 2px solid var(--orange-color);
+}
+
+/* Cards */
+
+.notification-card {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 24px;
+
+    background: black;
+}
+
+.notification-card__header {
+    padding-top: 16px;
+    border-top: 1px solid #616161;
+}
+
+.notification-card__date {
+    padding-top: 16px;
+    margin-bottom: 16px;
+
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--light-grey-color);
+}
+
+.notification-card__content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 16px;
+}
+
+.notification-card__icon {
+    border-radius: 16px;
+    width: 42px;
+    height: 42px;
+}
+
+.notification-card__details {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.notification-card__heading {
+    font-weight: 500;
+    line-height: 140%;
+}
+
+.notification-card__amount {
+    font-weight: 600;
+    font-size: 21px;
+    color: var(--orange-color);
+}
+
+.notification-card:not(:has(article)) {
+    border-bottom: 1px solid var(--light-grey-color);
+}
+
+.notification-card__inner {
+    font-weight: 400;
+    line-height: 140%;
+    color: var(--light-grey-color);
+}
+
+.notification-card__account {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.icon-dot {
+    width: 5px;
+    height: 5px;
+    fill: var(--light-grey-color);
+    padding: 7px 3px 4px 4px;
+}
+
+.notification-card__balance,
+.notification-card__text
+ {
+    font-weight: 400;
+    line-height: 140%;
+    color: var(--light-grey-color);
+}
+
+
+.notification-card__timestamp {
+    color: #616161;
+}
+
+/* svg */
+
+.notification-card__svg {
+    display: grid;
+    place-items: center;
+    background: #0f0f0f;
+    border-radius: 16px;
+    width: 42px;
+    height: 42px;
+}
+
+.notification-card__svg svg {
+    width: 26px;
+    height: 26px;
+    object-fit: contain;
+    transform: translateX(3px);
+}
+
+.notification-card-content--wrapper{
+ display: flex;
+ justify-content: space-between;
+}
+
+
+svg.alert-dot {
+    fill: var(--orange-color);
+    height: 6px;
+    width: 6px;
+}
+
+/* NavBottom */
+
+.nav-bottom {
+    background: black;
+    padding-bottom: 12px;
+    padding-top: 12px;
+}
+
+.nav-bottom__list {
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav-bottom__item {
+}
+
+.nav-bottom__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    transition: fill 0.2s ease-in-out;
+}
+
+.nav-bottom__icon {
+    width: 21px;
+    height: 20px;
+
+    fill: white;
+
+    transition: fill 0.2s ease-in-out;
+}
+
+.nav-bottom__link:hover,
+.nav-bottom__link:active,
+.nav-bottom__link:focus {
+    color: var(--orange-color);
+}
+
+.nav-bottom__link:hover .nav-bottom__icon,
+.nav-bottom__link:active .nav-bottom__icon,
+.nav-bottom__link:focus .nav-bottom__icon {
+    fill: var(--orange-color);
+}

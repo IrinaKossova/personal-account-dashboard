@@ -1,0 +1,207 @@
+ .form-field-hint {
+    font-weight: 400;
+    line-height: 150%;
+}
+
+.center-text-dark {
+    color: rgba(0, 0, 0, 0.88);
+    text-align: center;
+}
+
+.auth-overlay {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 52px;
+    gap: 24px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.auth-overlay__company {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-weight: bold;
+}
+
+.auth-overlay__company:focus,
+.auth-overlay__company:hover,
+.auth-overlay__company:active {
+    color: var(--primary-color);
+}
+
+.auth-overlay__company::before {
+    content: "";
+    display: block;
+    width: 24px;
+    height: 24px;
+    background-image: url('/images/auth/company.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.auth-overlay__title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 133%;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+.login-form__input,
+.login-form__button {
+    width: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+    border: 1px solid var(--light-brown-color);
+    border-radius: 6px;
+}
+
+.login-form__input {
+    height: 40px;
+    padding: 8px 11px 8px 40px;
+    color: #000;
+}
+
+.login-form__input::placeholder {
+    color: rgba(0, 0, 0, 0.25);
+}
+
+.login-form__field-wrap {
+    position: relative;
+}
+
+.login-form__icon {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.login-form__icon--email {
+    background-image: url('/images/auth/email.svg');
+}
+
+.login-form__icon--password {
+    background-image: url('/images/auth/password.svg');
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.login-form__input:focus,
+.login-form__input:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+    outline: none;
+}
+
+.login-form__button {
+    height: 40px;
+    padding: 0 11px;
+    background-color: rgba(0, 0, 0, 0.04);
+    color: rgba(0, 0, 0, 0.25);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.login-form__button:hover,
+.login-form__button:focus,
+.login-form__button:active {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: #fff;
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+}
+
+.auth-overlay__header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.auth-overlay__back-arrow-button {
+    position: absolute;
+    left: 4px;
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.auth-overlay__back-arrow {
+    width: 20px;
+    height: 20px;
+}
+
+.login-form__field-wrap--code {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+}
+
+.login-form__input--code-digit {
+    flex: 1;
+    height: 56px;
+    max-width: 56px;
+    padding: 0;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 500;
+    border: 1px solid var(--light-brown-color);
+    border-radius: 6px;
+    line-height: 56px;
+    box-sizing: border-box;
+}
+
+.login-form__input--code-digit::placeholder {
+    color: transparent;
+}
+
+.login-form__input--code-digit:focus,
+.login-form__input--code-digit:active,
+.login-form__input--code-digit:hover {
+    caret-color: #000;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+    outline: none;
+}
+
+.auth-overlay__back-arrow-button:hover .auth-overlay__back-arrow,
+.auth-overlay__back-arrow-button:active .auth-overlay__back-arrow,
+.auth-overlay__back-arrow-button:focus .auth-overlay__back-arrow {
+    fill: var(--primary-color);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    display: none;
+}
+
+ input[type="number"] {
+    -moz-appearance: textfield;
+}

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Account</title>
+    <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.png">
+    <meta name="description"
+        content="Mobile banking app with features like expense tracking, notifications, payments, history, and analytics.">
+    <meta name="keywords"
+        content="banking, finance, mobile app, expenses, notifications, payments, history, analytics, budget, money management">
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/invalidCode.js" defer></script>
+</head>
+<body>
+    <header></header>
+    <main>
+        <!-- Auth -->
+        <section role="dialog" aria-labelledby="auth-title" aria-modal="true" class="auth-overlay">
+            <a href="#!" class="auth-overlay__company center-text-dark">Company</a>
+        
+            <h1 id="auth-title" class="auth-overlay__title center-text-dark">Sign in to your account to continue</h1>
+        
+            <form class="login-form">
+                <div class="login-form__field-wrap login-form__field-wrap--email">
+                    <label for="input-email" class="login-form__label visually-hidden">Email</label>
+                    <input id="input-email" type="email" class="login-form__input form-field-hint" placeholder="Email" required
+                        aria-required="true">
+                    <span class="login-form__icon login-form__icon--email"></span>
+                </div>
+        
+                <div class="login-form__field-wrap login-form__field-wrap--password">
+                    <label for="input-password" class="login-form__label visually-hidden">Password</label>
+                    <input id="input-password" type="password" class="login-form__input form-field-hint" placeholder="Password"
+                        required aria-required="true">
+                    <span class="login-form__icon login-form__icon--password"></span>
+                </div>
+                <button type="button" class="login-form__button form-field-hint">Log in</button>
+            </form>
+        </section>        
+        <section role="dialog" aria-labelledby="auth-title" aria-modal="true" class="auth-overlay">
+            <div class="auth-overlay__header">
+                <button class="auth-overlay__back-arrow-button" aria-label="Back">
+                    <svg class="auth-overlay__back-arrow" aria-hidden="true">
+                        <use href="/images/sprite.svg#back"></use>
+                    </svg>
+                </button>
+                <a href="#!" class="auth-overlay__company center-text-dark">Company</a>
+            </div>
+        
+            <h1 id="auth-title" class="auth-overlay__title center-text-dark">Two-Factor Authentication</h1>
+        
+            <p class="auth-overlay__description center-text-dark">Enter the 6-digit code from the Google Authenticator app</p>
+        
+            <form class="login-form">
+                <div class="login-form__field-wrap login-form__field-wrap--code">
+                    <label for="input-code-1" class="login-form__label visually-hidden">Code Digit 1</label>
+                    <input id="input-code-1" type="number" class="login-form__input login-form__input--code-digit center-text-dark"
+                        required aria-required="true" maxlength="1">
+            
+                    <label for="input-code-2" class="login-form__label visually-hidden">Code Digit 2</label>
+                    <input id="input-code-2" type="number" class="login-form__input login-form__input--code-digit center-text-dark"
+                        required aria-required="true" maxlength="1">
+            
+                    <label for="input-code-3" class="login-form__label visually-hidden">Code Digit 3</label>
+                    <input id="input-code-3" type="number" class="login-form__input login-form__input--code-digit center-text-dark"
+                        required aria-required="true" maxlength="1">
+            
+                    <label for="input-code-4" class="login-form__label visually-hidden">Code Digit 4</label>
+                    <input id="input-code-4" type="number" class="login-form__input login-form__input--code-digit center-text-dark"
+                        required aria-required="true" maxlength="1">
+            
+                    <label for="input-code-5" class="login-form__label visually-hidden">Code Digit 5</label>
+                    <input id="input-code-5" type="number" class="login-form__input login-form__input--code-digit center-text-dark"
+                        required aria-required="true" maxlength="1">
+            
+                    <label for="input-code-6" class="login-form__label visually-hidden">Code Digit 6</label>
+                    <input id="input-code-6" type="number" class="login-form__input login-form__input--code-digit center-text-dark"
+                        required aria-required="true" maxlength="1">
+                </div>
+            
+                <button type="button" class="login-form__button new-form__button form-field-hint">Get new</button>
+            </form> 
+        </section>
+        <!-- Top -->
+    <div class="header-status">
+        <time class="header-status__time" datetime="09:41">9:41</time>
+        <div class="header-status__icons" aria-hidden="true">
+            <svg class="icon icon--signal-bars">
+                <use xlink:href="/images/sprite.svg#signal"></use>
+            </svg>
+            <svg class="icon icon--wi-fi">
+                <use xlink:href="/images/sprite.svg#wifi"></use>
+            </svg>
+            <svg class="icon icon--battery">
+                <use xlink:href="/images/sprite.svg#battery"></use>
+            </svg>
+        </div>
+    </div>
+    <!-- Home -->
+    <nav class="main-menu">
+        <div class="main-menu__top-bar">
+            <button class="main-menu__button main-menu__button_profile" aria-label="Go to user profile">
+                <div class="main-menu__profile-wrapper">
+                    <svg class="icon main-menu__profile-icon" aria-hidden="true">
+                        <use xlink:href="/images/sprite.svg#user"></use>
+                    </svg>
+                    <span class="main-menu__username section-header-text">Charlotte</span>
+                </div>
+            </button>
+            <button class="main-menu__button main-menu__button_qr-scan" aria-label="Scan QR code">
+                <svg class="icon main-menu__qr-code-icon" aria-hidden="true">
+                    <use xlink:href="/images/sprite.svg#qr"></use>
+                </svg>
+            </button>
+        </div>
+        <div class="main-menu__buttons-block">
+            <button class="main-menu__button">
+                <svg class="icon main-menu__button-icon" aria-hidden="true">
+                    <use xlink:href="/images/sprite.svg#travel"></use>
+                </svg>
+                <span class="main-menu__button-text">Travel</span>
+            </button>
+            <button class="main-menu__button">
+                <svg class="icon main-menu__button-icon" aria-hidden="true">
+                    <use xlink:href="/images/sprite.svg#delivery"></use>
+                </svg>
+                <span class="main-menu__button-text">Delivery</span>
+            </button>
+            <button class="main-menu__button">
+                <svg class="icon main-menu__button-icon" aria-hidden="true">
+                    <use xlink:href="/images/sprite.svg#bonuses"></use>
+                </svg>
+                <span class="main-menu__button-text">Bonuses</span>
+            </button>
+            <button class="main-menu__button">
+                <svg class="icon main-menu__button-icon" aria-hidden="true">
+                    <use xlink:href="/images/sprite.svg#support"></use>
+                </svg>
+                <span class="main-menu__button-text">Support</span>
+            </button>
+        </div>
+    </nav>
+    
+    <section class="accounts-block">
+        <div class="accounts-block__account accounts-block__account_debit">
+            <svg class="icon accounts-block__card-icon" aria-hidden="true">
+                <use xlink:href="/images/sprite.svg#debit"></use>
+            </svg>
+            <span class="accounts-block__balance">$4,098.12</span>
+            <div class="accounts-block__account-details">
+                <span class="accounts-block__account-type">Debit</span>
+                <span class="accounts-block__account-number">
+                    <svg class="icon accounts-block__dot-icon" aria-hidden="true">
+                        <use xlink:href="/images/sprite.svg#dot"></use>
+                    </svg>
+                    <svg class="icon accounts-block__dot-icon" aria-hidden="true">
+                        <use xlink:href="/images/sprite.svg#dot"></use>
+                    </svg>
+                    4385
+                </span>
+            </div>
+        </div>
+        <div class="accounts-block__account accounts-block__account_virtual">
+            <svg class="icon accounts-block__card-icon" aria-hidden="true">
+                <use xlink:href="/images/sprite.svg#debit"></use>
+            </svg>
+            <span class="accounts-block__balance">$14.71</span>
+            <div class="accounts-block__account-details">
+                <span class="accounts-block__account-type">Virtual</span>
+                <span class="accounts-block__account-number">
+                    <svg class="icon accounts-block__dot-icon" aria-hidden="true">
+                        <use xlink:href="/images/sprite.svg#dot"></use>
+                    </svg>
+                    <svg class="icon accounts-block__dot-icon" aria-hidden="true">
+                        <use xlink:href="/images/sprite.svg#dot"></use>
+                    </svg>
+                    9081
+                </span>
+            </div>
+        </div>
+        <button class="accounts-block__add-account-button" aria-label="Add Account">
+            <svg class="icon accounts-block__plus-icon" aria-hidden="true">
+                <use xlink:href="/images/sprite.svg#plus"></use>
+            </svg>
+        </button>
+    </section>
+    
+    <section class="expenses-block">
+        <div class="expenses-block__header">
+            <div class="expenses-block__title-wrapper">
+                <span class="expenses-block__text main-title">Expenses in</span>
+                <span class="expenses-block__month main-title">June</span>
+            </div>
+            <span class="expenses-block__total-amount">$5,091</span>
+        </div>
+        <div class="expenses-block__chart">
+            <div class="bar-segments">
+                <svg class="bar-container segment-1-container bar-segment" width="34.75%" height="8px">
+                    <use xlink:href="/images/sprite.svg#bar"></use>
+                </svg>
+                <svg class="bar-container segment-2-container bar-segment" width="26.23%" height="8px">
+                    <use xlink:href="/images/sprite.svg#bar"></use>
+                </svg>
+                <svg class="bar-container segment-3-container bar-segment" width="25.00%" height="8px">
+                    <use xlink:href="/images/sprite.svg#bar"></use>
+                </svg>
+                <svg class="bar-container segment-4-container bar-segment" width="17.59%" height="8px">
+                    <use xlink:href="/images/sprite.svg#bar"></use>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+<section class="section">
+    <h2 class="section__title section-header-text section-header-text">Today</h2>
+    <article class="card">
+        <div class="card-content">
+        <img class="card__image" src="/images/avatar.jpg" alt="Matthew Billson" aria-hidden="true">
+        <div class="card__info">
+            <h3 class="card__name">Matthew Billson</h3>
+            <div class="card__category">
+                <svg class="card__icon" aria-label="Money Transfer">
+                    <use xlink:href="/images/sprite.svg#dotbig"></use>
+                </svg>
+                <span class="card__category-text expense-detail-muted">Money Transfer</span>
+            </div>
+            </div>
+        </div>
+        <div class="card__details">
+            <span class="card__sum">$56.19</span>
+            <time class="card__date expense-detail-muted" datetime="2023-06-09T12:08:00">Jun 9, 12:08</time>
+        </div>
+    </article>
+</section>
+
+<section class="section">
+    <h2 class="section__title section-header-text section-header-text">Yesterday</h2>
+    <article class="card">
+        <div class="card-content">
+        <img class="card__image" src="/images/starbucks.jpg" alt="Starbucks" aria-hidden="true">
+        <div class="card__info">
+            <h3 class="card__name">Starbucks</h3>
+            <div class="card__category">
+                <svg class="card__icon" aria-label="Food">
+                    <use xlink:href="/images/sprite.svg#dotbig"></use>
+                </svg>
+                <span class="card__category-text expense-detail-muted ">Food</span>
+            </div>
+        </div>
+        </div>
+        <div class="card__details">
+            <span class="card__sum">$122.47</span>
+            <time class="card__date expense-detail-muted" datetime="2023-06-08T19:21:00">Jun 8, 19:21</time>
+        </div>
+    </article>
+    <article class="card">
+        <div class="card-content">
+        <img class="card__image" src="/images/netflix.jpg" alt="Netflix" aria-hidden="true">
+        <div class="card__info">
+            <h3 class="card__name">Netflix</h3>
+            <div class="card__category">
+                <svg class="card__icon" aria-label="Entertainment">
+                    <use xlink:href="/images/sprite.svg#dotbig"></use>
+                </svg>
+                <span class="card__category-text expense-detail-muted ">Entertainment</span>
+            </div>
+            </div>
+        </div>
+        <div class="card__details">
+            <span class="card__sum">$13.17</span>
+            <time class="card__date expense-detail-muted" datetime="2023-06-08T08:53:00">Jun 8, 08:53</time>
+        </div>
+    </article>
+</section>
+<!-- Notifications -->
+<section class="notifications-section">
+    <button class="notifications-section__back-button" aria-label="Back"><</button>
+            <h1 class="notifications-section__title main-title">Notifications</h1>
+            <button class="notifications-section__icon-button">
+                <svg aria-hidden="true" focusable="false">
+                    <use href="/images/sprite.svg#chat"></use>
+                </svg>
+            </button>
+</section>
+
+<nav class="notifications-nav">
+    <ul class="notifications-nav__list">
+        <li class="notifications-nav__item">
+            <a href="#!" class="notifications-nav__link" aria-current="page">
+                <span class="notifications-nav__text">All</span>
+            </a>
+        </li>
+        <li class="notifications-nav__item">
+            <a href="#!" class="notifications-nav__link">
+                <span class="notifications-nav__text">Payments</span>
+            </a>
+        </li>
+        <li class="notifications-nav__item">
+            <a href="#!" class="notifications-nav__link">
+                <span class="notifications-nav__text">System</span>
+            </a>
+        </li>
+        <li class="notifications-nav__item">
+            <a href="#!" class="notifications-nav__link">
+                <span class="notifications-nav__text">Delivery</span>
+            </a>
+        </li>
+        <li class="notifications-nav__item">
+            <a href="#!" class="notifications-nav__link">
+                <span class="notifications-nav__text">Travel</span>
+            </a>
+        </li>
+    </ul>
+</nav>
+
+<section class="notifications-page">
+    <article class="notification-card">
+        <header class="notification-card__header">
+            <time class="notification-card__date" datetime="2025-06-17">TODAY, 17 JUNE</time>
+        </header>
+        <div class="notification-card-content--wrapper">
+        <div class="notification-card__content">
+                <img class="notification-card__icon" src="/images/femaleAvatar.jpg" alt="User icon">
+            <div class="notification-card__details">
+                <h2 class="notification-card__heading">Received from Anna</h2>
+                <p class="notification-card__amount notification-card__amount--positive">+ $110</p>
+                <div class="notification-card__inner">
+                    <p class="notification-card__account">Debit <svg class="icon-dot">
+                            <use xlink:href="/images/sprite.svg#dot"></use></svg>
+                          <svg class="icon-dot"><use xlink:href="/images/sprite.svg#dot"></use>
+                        </svg> 4385</p>
+                </div>
+                <p class="notification-card__balance">$4,098.12</p>
+                <p class="notification-card__timestamp small-text-muted">17 June 2025, 17:49 · Payments</p>
+            </div>
+        </div>
+            <svg class="icon-dot alert-dot">
+                <use xlink:href="/images/sprite.svg#dotbig"></use>
+            </svg>
+        </div>
+    </article>
+    <article class="notification-card">
+        <header class="notification-card__header">
+            <time class="notification-card__date" datetime="2025-06-16">YESTERDAY, 16 JUNE</time>
+        </header>
+        <div class="notification-card__content">
+            <div class="notification-card__icon notification-card__svg">
+                <svg>
+                    <use xlink:href="/images/sprite.svg#offer"></use>
+                </svg>
+            </div>
+            <div class="notification-card__details">
+                <h2 class="notification-card__heading">See our limited offer!</h2>
+                <p class="notification-card__text">Would you like to visit new countries?</p>
+                <p class="notification-card__text">Maybe it's your time!</p>
+                <p class="notification-card__timestamp small-text-muted">16 June 2025, 23:08 · Travel</p>
+            </div>
+        </div>
+    </article>
+    <article class="notification-card">
+        <div class="notification-card__content">
+            <div class="notification-card__icon notification-card__svg">
+                <svg>
+                    <use xlink:href="/images/sprite.svg#sent"></use>
+                </svg>
+            </div>
+            <div class="notification-card__details">
+                <div class="notification-card__heading-wrapper">
+                    <h2 class="notification-card__heading">Sent to <svg class="icon-dot">
+                            <use xlink:href="/images/sprite.svg#dot"></use></svg>
+                         <svg class="icon-dot"><use xlink:href="/images/sprite.svg#dot"></use>
+                        </svg> 2041</h2>
+                </div>
+                <p class="notification-card__amount notification-card__amount--negative">-$14.62</p>
+                <div class="notification-card__inner">
+                    <p class="notification-card__account">Debit <svg class="icon-dot">
+                            <use xlink:href="/images/sprite.svg#dot"></use></svg>
+                           <svg class="icon-dot"> <use xlink:href="/images/sprite.svg#dot"></use>
+                        </svg> 4385</p>
+                </div>
+                <p class="notification-card__balance">$3,987.5</p>
+                <p class="notification-card__timestamp small-text-muted">16 June 2025, 06:18 · Payments</p>
+            </div>
+        </div>
+    </article>
+    <article class="notification-card">
+        <header class="notification-card__header">
+            <time class="notification-card__date" datetime="2025-03-24">24 MARCH, 2025</time>
+        </header>
+        <div class="notification-card__content">
+            <div class="notification-card__icon notification-card__svg">
+                <svg>
+                    <use xlink:href="/images/sprite.svg#login"></use>
+                </svg>
+            </div>
+            <div class="notification-card__details">
+                <h2 class="notification-card__heading">New login into account</h2>
+                <p class="notification-card__text">You have logged in from a new location:</p>
+                <p class="notification-card__text">iOS 26.0.1 · 109.255.84.7 · Spain</p>
+                <p class="notification-card__timestamp small-text-muted">24 March 2025, 15:44 · Security</p>
+            </div>
+        </div>
+    </article>
+</section>
+<!-- NavBottom -->
+<nav class="nav-bottom" aria-label="Main navigation">
+    <ul class="nav-bottom__list">
+        <li class="nav-bottom__item">
+            <a href="#!" class="nav-bottom__link" aria-current="page">
+                <svg class="nav-bottom__icon" aria-hidden="true" focusable="false">
+                    <use xlink:href="/images/sprite.svg#home"></use>
+                </svg>
+                <span class="nav-bottom__text small-text-muted">Home</span>
+            </a>
+        </li>
+        <li class="nav-bottom__item">
+            <a href="#!" class="nav-bottom__link">
+                <svg class="nav-bottom__icon" aria-hidden="true" focusable="false">
+                    <use xlink:href="/images/sprite.svg#payments"></use>
+                </svg>
+                <span class="nav-bottom__text small-text-muted">Payments</span>
+            </a>
+        </li>
+        <li class="nav-bottom__item">
+            <a href="#!" class="nav-bottom__link">
+                <svg class="nav-bottom__icon" aria-hidden="true" focusable="false">
+                    <use xlink:href="/images/sprite.svg#history"></use>
+                </svg>
+                <span class="nav-bottom__text small-text-muted">History</span>
+            </a>
+        </li>
+        <li class="nav-bottom__item">
+            <a href="#!" class="nav-bottom__link">
+                <svg class="nav-bottom__icon" aria-hidden="true" focusable="false">
+                    <use xlink:href="/images/sprite.svg#analytics"></use>
+                </svg>
+                <span class="nav-bottom__text small-text-muted">Analytics</span>
+            </a>
+        </li>
+        <li class="nav-bottom__item">
+            <a href="#!" class="nav-bottom__link">
+                <svg class="nav-bottom__icon" aria-hidden="true" focusable="false">
+                    <use xlink:href="/images/sprite.svg#chats"></use>
+                </svg>
+                <span class="nav-bottom__text small-text-muted">Chats</span>
+            </a>
+        </li>
+    </ul>
+</nav>
+    </main>
+    <footer></footer>
+</body>
+</html>
